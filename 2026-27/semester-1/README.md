@@ -210,6 +210,8 @@ The Cabinet also recognizes that sustainable institutional progress requires con
 
 Through these efforts, the Cabinet seeks to leave a stronger, more organized and forward-looking Society that future leadership can build upon.
 
+*We welcome your feedback on this report at https://sues-main.github.io/reports/2026-27/semester-1/#feedback or by email to sues@sun.ac.ug.*
+
 <p align="center"><b>ADVANCING INNOVATION</b></p>
 
 ---

@@ -188,3 +188,8 @@ footer.site a { color: var(--muted); }
   article { border: 0; padding: 0; }
   .cover { background: #fff; color: var(--ink); }
 }
+
+/* Feedback */
+.feedback { margin-top: 3rem; padding-top: 1.75rem; border-top: 1px solid var(--line); }
+.feedback iframe { width: 100%; max-width: none; height: 1250px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.feedback .form-alt { font-size: .95rem; color: var(--muted); }
