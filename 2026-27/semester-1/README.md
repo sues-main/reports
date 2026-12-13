@@ -77,9 +77,9 @@ The change was intended to establish a more professional, ambitious and visionar
 
 It was also intended to broaden the Society’s identity and membership outlook beyond students to accommodate academic staff and other relevant members of the engineering community. While the former motto emphasized students as innovators of tomorrow, the new motto positions SUES around the continuous advancement of innovation, regardless of one’s academic or professional position.
 
-The decision followed deliberations and student consultations, during which a majority of participating students voted to retain the previous motto. The Cabinet nevertheless adopted “Advancing Innovation” after considering the broader institutional vision and long-term direction of the Society.
+The decision followed deliberations and consultations with students, which brought out a range of views, including strong support for keeping the previous motto. After weighing this feedback alongside the Society’s broader vision and long-term direction, the Cabinet adopted “Advancing Innovation.” The previous motto remains a valued part of the Society’s history.
 
-According to the President, who spearheaded the rebranding vision, leadership requires looking beyond immediate preferences and making decisions that serve the broader interests and future aspirations of the institution. He emphasized that the responsibility of leaders is not only to reflect popular opinion but also to anticipate opportunities and position the institutions they lead for greater progress.
+According to the President, who spearheaded the rebranding vision, leadership involves listening carefully to members while also keeping the long-term aspirations of the institution in view. He emphasized that leaders have a responsibility to anticipate opportunities and position the institutions they lead for greater progress.
 
 The Cabinet therefore considered the new motto a necessary step towards encouraging a more ambitious culture of innovation, moving beyond student-level participation to a broader perspective that embraces advanced research, professional collaboration and institutional innovation.
 
