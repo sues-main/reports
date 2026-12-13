@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/sues-logo.png" alt="SUES logo" width="140"></p>
+<p align="center"><img src="assets/sues-gear.png" alt="SUES logo" width="140"></p>
 
 <h1 align="center">SUES Reports</h1>
 

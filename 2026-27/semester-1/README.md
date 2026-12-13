@@ -1,4 +1,4 @@
-<p align="center"><img src="images/logo-new.png" alt="SUES logo" width="150"></p>
+<p align="center"><img src="../../assets/sues-gear.png" alt="SUES logo" width="150"></p>
 
 <h1 align="center">End-of-Semester Report</h1>
 
