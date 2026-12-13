@@ -37,6 +37,15 @@ Each report also has a **GitHub Release** carrying a PDF version of the report.
 
 The website updates by itself a minute or two after changes are saved to the `main` branch.
 
+## Feedback form
+
+Each report page ends with a feedback form (a Google Form owned by the **sues@sun.ac.ug** Google account).
+
+- Responses go to a private Google Sheet, **"SUES Report Feedback (Responses)"**, in that account's Drive, and each new response is emailed to sues@sun.ac.ug.
+- Respondents' email addresses and phone numbers are never published on this site.
+- To add a new report to the form's "Which report?" list, edit the form while signed in as sues@sun.ac.ug.
+- `tools/create-feedback-form.gs` is the script that created the form, kept in case it ever needs to be rebuilt.
+
 ## Handover to the next Cabinet
 
 The `sues-main` organisation belongs to the Society, not to any one person. Officers use their own GitHub accounts; no password is ever passed on.
@@ -49,3 +58,4 @@ At the end of each term the outgoing Cabinet should:
 4. Remove the outgoing officers' owner access (or change it to *Member*).
 5. Make sure there are **always at least two owners**, so access never depends on one person.
 6. Update the organisation's contact email in *Settings* if it changes.
+7. Pass on access to the **sues@sun.ac.ug** Google account, which owns the feedback form and its responses.
