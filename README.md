@@ -26,14 +26,14 @@ reports/
         └── images/            pictures used in the report
 ```
 
-Each report also has a **GitHub Release** carrying its signed PDF.
+Each report also has a **GitHub Release** carrying a PDF version of the report.
 
 ## Adding a new report
 
 1. Create a folder for it, for example `2026-27/semester-2/`.
 2. Copy `index.html`, `README.md` and `images/` from the previous report and replace the text and pictures.
 3. Add a row to the table above and a card to the home page (`index.html`).
-4. Create a release (**Releases → Draft a new release**) with a tag such as `2026-27-semester-2`, and attach the signed PDF.
+4. Create a release (**Releases → Draft a new release**) with a tag such as `2026-27-semester-2`, and attach the PDF version.
 
 The website updates by itself a minute or two after changes are saved to the `main` branch.
 

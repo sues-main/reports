@@ -220,4 +220,4 @@ Through these efforts, the Cabinet seeks to leave a stronger, more organized and
 |---|---|
 | **Joseph Walusimbi**<br>President, SUES<br>ECS Year 3<br>14/12/2026 | **Eric Wamani**<br>General Secretary, SUES<br>ECS Year 2<br>14/12/2026 |
 
-*The signed copy is in the [PDF version](https://github.com/sues-main/reports/releases/tag/2026-27-semester-1).*
+*A [PDF version](https://github.com/sues-main/reports/releases/tag/2026-27-semester-1) of this report is also available.*
